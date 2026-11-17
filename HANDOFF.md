@@ -28,7 +28,7 @@ Netlify에도 DB 기능이 있지만 쓰지 않는다. 옮기려면 DB 연결 �
 1. **Supabase 프로젝트 생성** 후 SQL Editor에서 `schema.sql` → `migration_01.sql` 순서로 실행.
 2. **Project URL과 anon key 확보.** `service_role` 키는 절대 프런트에 넣지 않는다.
 3. **로컬 연결 확인.** 프로젝트 루트에 `.env`를 만들고(`.env.example` 참고) `npm run dev`로 응답 1건을 넣어 본다.
-4. **배포용 빌드.** `npm run build`. Vite는 빌드할 때 `.env` 값을 파일에 넣으므로, 로컬에서 빌드하면 `dist` 폴더를 Netlify에 끌어다 놓기만 하면 된다. GitHub 연동으로 Netlify가 빌드한다면 Netlify 환경변수에 `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`를 넣는다.
+4. **배포용 빌드.** `npm run build`. Vite는 빌드할 때 `.env` 값을 파일에 넣으므로, 로컬에서 빌드하면 `dist` 폴더를 Netlify에 끌어다 놓기만 하면 된다. GitHub 연동으로 Netlify가 빌드한다면 Netlify 환경변수에 `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`를 넣는다(예전 이름 `VITE_SUPABASE_ANON_KEY`도 동작).
 5. **배포 후 확인.** 배포 주소에서 1건 응답 → Supabase에서 들어왔는지 확인.
 6. **오픈 직전 초기화.** `migration_01.sql` 맨 아래 주석의 초기화 SQL 3줄을 실행하고, `live_stats`가 모두 0인지 확인.
 

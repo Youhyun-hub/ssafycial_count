@@ -1,7 +1,8 @@
 import { createClient } from '@supabase/supabase-js'
 
 const url = import.meta.env.VITE_SUPABASE_URL
-const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY
+// Supabase 대시보드는 이 키를 "Publishable key"라고 부르기도 해서 두 이름을 모두 받는다.
+const anonKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || import.meta.env.VITE_SUPABASE_ANON_KEY
 
 const missingConfig = !url || !anonKey
 // 배포본에서 설정이 빠졌을 때 가짜 데모 숫자를 실제 결과처럼 보여주지 않도록,

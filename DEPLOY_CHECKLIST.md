@@ -27,7 +27,7 @@
 - [ ] GitHub 저장소에 push
 - [ ] Netlify에서 저장소 Import
 - [ ] 환경변수 `VITE_SUPABASE_URL` 등록
-- [ ] 환경변수 `VITE_SUPABASE_ANON_KEY` 등록
+- [ ] 환경변수 `VITE_SUPABASE_PUBLISHABLE_KEY` 등록 (예전 이름 `VITE_SUPABASE_ANON_KEY`도 동작)
 - [ ] Deploy Preview에서 모바일 확인
 
 ### 오픈 직전

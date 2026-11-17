@@ -31,7 +31,7 @@ Supabase 프로젝트에서 SQL Editor를 열고 다음 순서로 실행합니�
 
 ```env
 VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
-VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+VITE_SUPABASE_PUBLISHABLE_KEY=YOUR_SUPABASE_PUBLISHABLE_KEY
 ```
 
 > `service_role` 키는 절대 프론트엔드에 넣지 마세요. 브라우저에는 anon key만 사용합니다.
@@ -53,7 +53,7 @@ VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
 5. Publish directory: `dist`
 6. Site configuration → Environment variables에 아래 2개 등록
    - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
+   - `VITE_SUPABASE_PUBLISHABLE_KEY` (예전 이름 `VITE_SUPABASE_ANON_KEY`도 동작)
 7. Deploy
 
 `netlify.toml`이 포함되어 있어서 기본 빌드 설정은 자동 인식됩니다.
