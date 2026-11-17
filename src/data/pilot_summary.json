@@ -1,0 +1,127 @@
+{
+  "round": "pilot_sep",
+  "n": 21,
+  "campus": {},
+  "dev_experience": {
+    "0": 10,
+    "2": 8,
+    "3": 3
+  },
+  "expected_study_time": {
+    "0": 4,
+    "1": 8,
+    "2": 6,
+    "3": 1,
+    "5": 1,
+    "6": 1
+  },
+  "actual_study_time": {
+    "0": 5,
+    "1": 7,
+    "2": 5,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+  },
+  "study_perception_vs_self": {
+    "peers_more": 6,
+    "same_bin": 8,
+    "peers_less": 7
+  },
+  "concern_before": {
+    "job": 8,
+    "class": 7,
+    "none": 2,
+    "relation": 2,
+    "stamina": 1,
+    "skill": 1
+  },
+  "burden_now": {
+    "job": 9,
+    "stamina": 5,
+    "time": 3,
+    "class": 2,
+    "none": 1,
+    "skill": 1
+  },
+  "confidence": {
+    "1": 1,
+    "2": 2,
+    "3": 13,
+    "4": 4,
+    "5": 1
+  },
+  "transition": [
+    {
+      "from": "job",
+      "to": "job",
+      "n": 5
+    },
+    {
+      "from": "class",
+      "to": "job",
+      "n": 3
+    },
+    {
+      "from": "class",
+      "to": "time",
+      "n": 2
+    },
+    {
+      "from": "job",
+      "to": "time",
+      "n": 1
+    },
+    {
+      "from": "none",
+      "to": "none",
+      "n": 1
+    },
+    {
+      "from": "job",
+      "to": "class",
+      "n": 1
+    },
+    {
+      "from": "stamina",
+      "to": "stamina",
+      "n": 1
+    },
+    {
+      "from": "relation",
+      "to": "job",
+      "n": 1
+    },
+    {
+      "from": "skill",
+      "to": "class",
+      "n": 1
+    },
+    {
+      "from": "job",
+      "to": "stamina",
+      "n": 1
+    },
+    {
+      "from": "class",
+      "to": "skill",
+      "n": 1
+    },
+    {
+      "from": "relation",
+      "to": "stamina",
+      "n": 1
+    },
+    {
+      "from": "none",
+      "to": "stamina",
+      "n": 1
+    },
+    {
+      "from": "class",
+      "to": "stamina",
+      "n": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ssafycial-predeploy-check",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.16",
+    "puppeteer-core": "^25.17.0"
+  }
+}

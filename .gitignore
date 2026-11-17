@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.local
+
+# 원본 응답(자유 서술 포함)은 저장소·배포물에 올리지 않는다
+*.csv
+_backup_before_game
+
+# 예전 방향의 프로토타입(로컬 보관용)
+interactive_prototype*.html
+preview_*.html
+previews
+
+# 배포 전 점검 도구가 만드는 캡처
+tools/predeploy/out
