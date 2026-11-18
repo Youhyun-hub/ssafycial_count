@@ -44,17 +44,12 @@ VITE_SUPABASE_PUBLISHABLE_KEY=YOUR_SUPABASE_PUBLISHABLE_KEY
 
 ## 4. Netlify 배포
 
-이미 Netlify를 사용해봤다면 이 방법이 가장 편합니다.
-
-1. GitHub에 이 프로젝트 push
-2. Netlify → **Add new site / Import an existing project**
-3. GitHub 저장소 선택
-4. Build command: `npm run build`
-5. Publish directory: `dist`
-6. Site configuration → Environment variables에 아래 2개 등록
+1. Build command: `npm run build`
+2. Publish directory: `dist`
+3. Site configuration → Environment variables에 아래 2개 등록
    - `VITE_SUPABASE_URL`
    - `VITE_SUPABASE_PUBLISHABLE_KEY` (예전 이름 `VITE_SUPABASE_ANON_KEY`도 동작)
-7. Deploy
+4. Deploy
 
 `netlify.toml`이 포함되어 있어서 기본 빌드 설정은 자동 인식됩니다.
 
